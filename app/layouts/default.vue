@@ -1,13 +1,17 @@
-<script lang="ts">
+<script>
 import {defineComponent} from 'vue'
 
 export default defineComponent({
-  name: "default"
+  name: "default",
+  setup() {
+    useHead({
+      script: [{src: "https://rum.benwake.co.uk/rum.js?key=ahdkzlf4xdmruniq1glg", async: true}]
+    })
+  }
 })
 </script>
 
 <template>
-  <script async src="https://rum.benwake.co.uk/rum.js?key=ahdkzlf4xdmruniq1glg"></script>
   <div id="Background" class="fixed top-0 bg-linear-to-b from-neutral-950 to-neutral-800 w-screen h-screen -z-50">
     <!-- Background stuff here -->
   </div>
